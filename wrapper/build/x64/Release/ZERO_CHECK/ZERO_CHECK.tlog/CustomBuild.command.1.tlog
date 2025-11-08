@@ -1,0 +1,10 @@
+^C:\USERS\ROELOF\DESKTOP\DESKTOP_2_NOV2025\BULLET3-WRAPPER_INCL_BULLET1_2\BULLET3-WRAPPER\WRAPPER\BUILD\CMAKEFILES\B6465C785F819C1CA6301A80EEFD2405\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Roelof/Desktop/DESKTOP_2_NOV2025/Bullet3-Wrapper_INCL_Bullet1_2/BULLET3-Wrapper/wrapper -BC:/Users/Roelof/Desktop/DESKTOP_2_NOV2025/Bullet3-Wrapper_INCL_Bullet1_2/BULLET3-Wrapper/wrapper/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Roelof/Desktop/DESKTOP_2_NOV2025/Bullet3-Wrapper_INCL_Bullet1_2/BULLET3-Wrapper/wrapper/build/BulletWrapper.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
